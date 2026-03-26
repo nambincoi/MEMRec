@@ -1,0 +1,9 @@
+dataset/
+saved/
+log/
+log_tensorboard/
+__pycache__/
+*.pyc
+*.npy
+system_memory/
+model_memory/
